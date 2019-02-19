@@ -7,9 +7,8 @@
 | Course Title | Course Title | Text(150)|
 
 
-
 ## Course Fee Calc
-To capture course fee / discount / funding at course and class level
+
 | Field Lable    | Field Purpose| Type         |
 | :------------- | :----------- | :----------: |
 |  Course | Master detail relationship   | Text(20)    |
@@ -20,6 +19,8 @@ To capture course fee / discount / funding at course and class level
 | MinusCalc | Fixed Amount / Percentage /  | Pick List |
 | MinusUnit | 0 for fixed amount | Number |
 | MinusAmount | Amount | Number |
+
+To capture course fee / discount / funding at course and class level
 
 ## Class
 | Field Lable    | Field Purpose| Type         |
