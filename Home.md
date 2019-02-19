@@ -6,18 +6,15 @@
 |  Course Code | Unique code of course   | Text(20)    |
 | Course Title | Course Title | Text(150)|
 
-## Course
-| Field Lable    | Field Purpose| Type         |
-| :------------- | :----------- | :----------: |
-|  Course Code | Unique code of course   | Text(20)    |
-| Course Title | Course Title | Text(150)|
+
 
 ## Course Fee Calc
+To capture course fee / discount / funding at course and class level
 | Field Lable    | Field Purpose| Type         |
 | :------------- | :----------- | :----------: |
 |  Course | Master detail relationship   | Text(20)    |
 | Component Name | Pick List Fee name | Pick List|
-| Amount | price Amount | Pick List |
+| Amount | price Amount | Number |
 | Add or Minus | -/+ | Pick List |
 | MinusType | Funding/Subsidy | Pick List |
 | MinusCalc | Fixed Amount / Percentage /  | Pick List |
